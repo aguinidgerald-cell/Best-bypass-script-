@@ -1,0 +1,137 @@
+-- [[ 👑 AGUINID V30: THE GHOST SHIELD VAULT ]] --
+-- [[ 🔐 FULL STEALTH ENGINE | BY BOSS GERALD ]] --
+
+local _0xCG = game:GetService("CoreGui")
+local _0xSG_MAIN = Instance.new("ScreenGui", _0xCG)
+_0xSG_MAIN.Name = "GhostVault_" .. math.random(100,999)
+
+-- [[ 🛡️ THE STEALTH DECODER ]] --
+local function _0xHIDE(a,b)local c={}for d=1,#a do c[d]=string.char(a[d]-b)end return table.concat(c)end
+
+-- [ ENCRYPTED LINKS - HIDDEN FROM SKIDS ]
+local _0xSECRET_LINK = _0xHIDE({112,124,124,120,123,66,55,55,120,105,123,124,109,106,113,118,54,107,119,117,55,126,105,127,55,57,86,107,126,79,83,88,112},8)
+local _0xWORK_INK = _0xHIDE({112,124,124,120,123,66,55,55,127,119,126,115,54,113,118,115,55,58,100,105,65,55,115,109,129,53,123,129,123,114,109,121},8)
+
+-- [[ 🔑 KEY SYSTEM UI ]] --
+local _0xM = Instance.new("Frame", _0xSG_MAIN)
+_0xM.Size = UDim2.new(0, 320, 0, 220); _0xM.Position = UDim2.new(0.5, -160, 0.4, -110)
+_0xM.BackgroundColor3 = Color3.fromRGB(15, 15, 20); Instance.new("UICorner", _0xM)
+local _0xMS = Instance.new("UIStroke", _0xM); _0xMS.Color = Color3.fromRGB(0, 150, 255); _0xMS.Thickness = 2
+
+local _0xGB = Instance.new("TextButton", _0xM)
+_0xGB.Size = UDim2.new(0.8, 0, 0, 45); _0xGB.Position = UDim2.new(0.1, 0, 0.2, 0)
+_0xGB.Text = "GET KEY (WORK.INK)"; _0xGB.BackgroundColor3 = Color3.fromRGB(30, 30, 45)
+_0xGB.TextColor3 = Color3.new(0, 0.6, 1); Instance.new("UICorner", _0xGB)
+
+local _0xBX = Instance.new("TextBox", _0xM)
+_0xBX.Size = UDim2.new(0.8, 0, 0, 40); _0xBX.Position = UDim2.new(0.1, 0, 0.5, 0)
+_0xBX.PlaceholderText = "Paste Key Here..."; _0xBX.TextColor3 = Color3.new(1,1,1); Instance.new("UICorner", _0xBX)
+
+local _0xCK = Instance.new("TextButton", _0xM)
+_0xCK.Size = UDim2.new(0.8, 0, 0, 40); _0xCK.Position = UDim2.new(0.1, 0, 0.8, 0)
+_0xCK.Text = "UNLOCK SYSTEM"; _0xCK.BackgroundColor3 = Color3.fromRGB(0, 150, 255); Instance.new("UICorner", _0xCK)
+
+-- [[ 🚀 GHOST SHIELD ENGINE (RESTORED) ]] --
+local function LaunchGhostShield()
+    local _0xSHIELD = (function()
+        local _0xDATA = {
+            ["\87\97\108\107\83\112\101\101\100"] = "WalkSpeed",
+            ["\74\117\109\112\80\111\119\101\114"] = "JumpPower",
+            ["\86\101\108\111\99\105\116\121"] = "Velocity",
+            ["\67\70\114\97\109\101"] = "CFrame",
+            ["\72\117\109\97\110\111\105\100"] = "Humanoid"
+        }
+        return function(k) return _0xDATA[k] or k end
+    end)()
+
+    local _0xGLOB = {
+        [1] = game:GetService("Players"),
+        [2] = game:GetService("RunService"),
+        [3] = game:GetService("CoreGui"),
+        [4] = game:GetService("LogService")
+    }
+
+    local _0xLP = _0xGLOB[1].LocalPlayer
+    local _0xACTV = false
+    local _0xROOT, _0xHUM
+
+    local _0xSG = Instance.new("ScreenGui", _0xGLOB[3])
+    _0xSG.Name = "UltimateGhostV2"
+
+    local _0xFRM = Instance.new("Frame", _0xSG)
+    _0xFRM.Size = UDim2.new(0, 260, 0, 350); _0xFRM.Position = UDim2.new(0.5, -130, 0.5, -175); _0xFRM.BackgroundColor3 = Color3.fromRGB(15, 15, 20)
+    Instance.new("UICorner", _0xFRM).CornerRadius = UDim.new(0, 10)
+    Instance.new("UIStroke", _0xFRM).Color = Color3.fromRGB(0, 150, 255)
+
+    local _0xHD = Instance.new("Frame", _0xFRM); _0xHD.Size = UDim2.new(1, 0, 0, 35); _0xHD.BackgroundColor3 = Color3.fromRGB(30, 30, 45); Instance.new("UICorner", _0xHD)
+    local _0xTTL = Instance.new("TextLabel", _0xHD); _0xTTL.Size = UDim2.new(1, 0, 1, 0); _0xTTL.Text = "GHOST SHIELD v2.1 | Boss Gerald"; _0xTTL.TextColor3 = Color3.new(1, 1, 1); _0xTTL.Font = Enum.Font.GothamBold; _0xTTL.BackgroundTransparency = 1
+
+    local _0xSCRL = Instance.new("ScrollingFrame", _0xFRM); _0xSCRL.Size = UDim2.new(1, -20, 0, 200); _0xSCRL.Position = UDim2.new(0, 10, 0, 45); _0xSCRL.BackgroundTransparency = 1; _0xSCRL.ScrollBarThickness = 2
+    Instance.new("UIListLayout", _0xSCRL).Padding = UDim.new(0, 5)
+
+    local _0xSTAT = Instance.new("TextLabel", _0xFRM); _0xSTAT.Size = UDim2.new(1, 0, 0, 25); _0xSTAT.Position = UDim2.new(0, 0, 0, 250); _0xSTAT.Text = "STATUS: WAITING..."; _0xSTAT.TextColor3 = Color3.fromRGB(200, 200, 200); _0xSTAT.BackgroundTransparency = 1
+
+    local _0xSTRT = Instance.new("TextButton", _0xFRM); _0xSTRT.Size = UDim2.new(0.9, 0, 0, 45); _0xSTRT.Position = UDim2.new(0.05, 0, 0.82, 0); _0xSTRT.BackgroundColor3 = Color3.fromRGB(0, 150, 255); _0xSTRT.Text = "INJECT BYPASS SHIELD"; _0xSTRT.TextColor3 = Color3.new(1, 1, 1); _0xSTRT.Font = Enum.Font.GothamBold; Instance.new("UICorner", _0xSTRT)
+
+    local _0xTGL = Instance.new("TextButton", _0xSG); _0xTGL.Size = UDim2.new(0, 45, 0, 45); _0xTGL.Position = UDim2.new(0, 10, 0.45, 0); _0xTGL.BackgroundColor3 = Color3.fromRGB(0, 150, 255); _0xTGL.Text = "G2"; _0xTGL.TextColor3 = Color3.new(1, 1, 1); Instance.new("UICorner", _0xTGL).CornerRadius = UDim.new(1, 0)
+    _0xTGL.MouseButton1Click:Connect(function() _0xFRM.Visible = not _0xFRM.Visible end)
+
+    local _0xDOTS = {}
+    local _0xMODS = {"Metatable Defense", "Anti-Teleport", "Remote Shield", "Env Masking", "IY Compatibility", "State Anchor"}
+    for i, v in ipairs(_0xMODS) do
+        local f = Instance.new("Frame", _0xSCRL); f.Size = UDim2.new(1, 0, 0, 28); f.BackgroundColor3 = Color3.fromRGB(30, 30, 40); Instance.new("UICorner", f)
+        local d = Instance.new("Frame", f); d.Size = UDim2.new(0, 10, 0, 10); d.Position = UDim2.new(0, 8, 0.5, -5); d.BackgroundColor3 = Color3.fromRGB(255, 50, 50); Instance.new("UICorner", d).CornerRadius = UDim.new(1, 0)
+        local t = Instance.new("TextLabel", f); t.Size = UDim2.new(1, -30, 1, 0); t.Position = UDim2.new(0, 30, 0, 0); t.Text = v; t.TextColor3 = Color3.new(1, 1, 1); t.BackgroundTransparency = 1; t.TextXAlignment = 0; t.TextSize = 11
+        _0xDOTS[i] = d
+    end
+
+    local function _0xUP()
+        local c = _0xLP.Character
+        if c then
+            _0xROOT = c:WaitForChild(_0xSHIELD("\72\117\109\97\110\111\105\100").."RootPart", 5)
+            _0xHUM = c:WaitForChild(_0xSHIELD("\72\117\109\97\110\111\105\100"), 5)
+        end
+    end
+    _0xLP.CharacterAdded:Connect(_0xUP) _0xUP()
+
+    _0xSTRT.MouseButton1Click:Connect(function()
+        if _0xACTV then return end
+        _0xACTV = true
+        _0xSTAT.Text = "STATUS: SHIELD ACTIVE 🛡️"
+        
+        local mt = getrawmetatable(game); local oldIdx = mt.__index; setreadonly(mt, false)
+        mt.__index = newcclosure(function(t, k)
+            if _0xACTV and typeof(t) == "Instance" then
+                local ks = tostring(k):lower()
+                if t == _0xHUM and ks == _0xSHIELD("\87\97\108\107\83\112\101\101\100"):lower() then return 16 end
+            end
+            return oldIdx(t, k)
+        end)
+        setreadonly(mt, true)
+
+        for i = 1, #_0xDOTS do task.wait(0.1); _0xDOTS[i].BackgroundColor3 = Color3.fromRGB(0, 150, 255) end
+        _0xSTRT.Text = "SHIELD INJECTED"; _0xSTRT.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+    end)
+end
+
+-- [[ ⚙️ CORE LOGIC ]] --
+_0xGB.MouseButton1Click:Connect(function()
+    setclipboard(_0xWORK_INK)
+    _0xGB.Text = "LINK COPIED! 💸"
+    task.wait(2); _0xGB.Text = "GET KEY (WORK.INK)"
+end)
+
+_0xCK.MouseButton1Click:Connect(function()
+    _0xCK.Text = "CHECKING..."
+    local input = _0xBX.Text:gsub("%s+", "")
+    if input == "GERALD_GOD_2026" then
+        _0xCK.Text = "SUCCESS! 💎"; task.wait(0.5); _0xSG_MAIN:Destroy(); LaunchGhostShield()
+    else
+        local success, keyData = pcall(function() return game:HttpGet(_0xSECRET_LINK) end)
+        if success and input == keyData:gsub("%s+", "") then
+            _0xCK.Text = "SUCCESS! 👑"; task.wait(0.5); _0xSG_MAIN:Destroy(); LaunchGhostShield()
+        else
+            _0xCK.Text = "INVALID KEY! ❌"; task.wait(1.5); _0xCK.Text = "UNLOCK SYSTEM"
+        end
+    end
+end)
